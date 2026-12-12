@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/R-4.1%2B-276DC3?style=flat-square" alt="R 4.1 or later">
   <a href="LICENSE.md"><img src="https://img.shields.io/badge/license-MIT-555555?style=flat-square" alt="MIT license"></a>
 </p>
-<p><a href="#validation-coverage"><strong>730 verified public-data source groups</strong></a> across 5 subject areas.</p>
+<p><a href="#validation-coverage"><strong>930 verified public-data source groups</strong></a> across 5 subject areas.</p>
 <p><a href="#download-and-install"><img src="https://img.shields.io/badge/Download_%26_Install-R_source-0969DA?style=for-the-badge" alt="Download and install the R source package"></a></p>
 <p><a href="#for-ai-agents">For AI Agents</a> | <a href="#quick-start">Quick Start</a> | <a href="#four-small-examples">Four Examples</a> | <a href="AGENTS.md">Agent Guide</a> | <a href="#contact">Research &amp; Contact</a></p>
 </div>
@@ -43,8 +43,9 @@ Rscript --vanilla exec/tidypanel.R describe
 
 `describe` prints the `tidypanel.clean` contract. It does **not** create
 `request.json`. For a first run, pick one of the four fictional examples in
-`tool.examples`. Set its `request.output_dir` to a new directory outside the
-package. Write **only the `request` object** to `request.json` as UTF-8 JSON,
+`tool.examples`. Set `request.output_dir` to a new path outside the package.
+Create the parent directory if needed, but let TidyPanel create the output
+directory. Write **only the `request` object** to `request.json` as UTF-8 JSON,
 then run:
 
 ```sh
@@ -64,7 +65,7 @@ or automatic registration with every agent.
 
 ### Public Data From Around The World. Tested Beyond Toy Examples.
 
-| **730** | **5** | **0** |
+| **930** | **5** | **0** |
 | :---: | :---: | :---: |
 | Public-data source groups, deduplicated | Distinct subject areas | AI inference tokens for local cleaning |
 
@@ -208,8 +209,9 @@ send the same object on standard input, then close that input stream:
 
 This request uses one of the four fictional demos, not an additional dataset.
 For another source, declare its own missing markers and choose its intended
-Excel `sheet` or ZIP `archive_member`. All paths are relative to the process
-working directory, including requests read from files.
+Excel `sheet` or ZIP `archive_member`. Use absolute local paths or resolve
+relative paths from the directory where you launch `Rscript`, not the
+directory containing `request.json`.
 
 Pass `.csv.gz`, `.tsv.gz`, `.txt.gz` or `.rdb.gz` directly as `input`;
 manual extraction is not required. Keep the compressed source instead of

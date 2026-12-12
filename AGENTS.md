@@ -41,14 +41,16 @@ Rscript --vanilla exec/tidypanel.R clean --request request.json
 ```
 
 The required JSON keys are `input`, `output_dir` and `na_strings`.
-The request is a UTF-8 JSON object, at most 65536 bytes. Paths are relative to
-the process working directory, including when a request is read from a file.
+The request is a UTF-8 JSON object, at most 65536 bytes. Keep absolute local
+paths as supplied. Resolve relative paths from the process working directory,
+not the directory containing the request file.
 
 For caller data, select an authorized existing local file and obtain missing
 markers from its source or the caller. An empty marker array declares none.
 Do not guess marker meanings, units, timezones or unsupported table layouts.
 
-Output needs a new directory with an existing parent. URLs, network-share
+Create only the parent of `output_dir` if needed. Leave `output_dir` itself
+for TidyPanel to create. URLs, network-share
 paths, unknown request keys and existing output directories are rejected.
 Select one Excel sheet or ZIP member when necessary. Keep `auto_pivot` false
 unless reshaping is intended. Keep `preview_rows` at zero unless a preview is
