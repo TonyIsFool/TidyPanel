@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/R-4.1%2B-276DC3?style=flat-square" alt="R 4.1 or later">
   <a href="LICENSE.md"><img src="https://img.shields.io/badge/license-MIT-555555?style=flat-square" alt="MIT license"></a>
 </p>
-<p><a href="#validation-coverage"><strong>630 verified public-data source groups</strong></a> across 5 subject areas.</p>
+<p><a href="#validation-coverage"><strong>730 verified public-data source groups</strong></a> across 5 subject areas.</p>
 <p><a href="#download-and-install"><img src="https://img.shields.io/badge/Download_%26_Install-R_source-0969DA?style=for-the-badge" alt="Download and install the R source package"></a></p>
 <p><a href="#for-ai-agents">For AI Agents</a> | <a href="#quick-start">Quick Start</a> | <a href="#four-small-examples">Four Examples</a> | <a href="AGENTS.md">Agent Guide</a> | <a href="#contact">Research &amp; Contact</a></p>
 </div>
@@ -34,17 +34,23 @@ total savings depend on the workflow. Review results before analysis.
 
 **Find the contract. Run the cleaner. Read only what you need.**
 
-After [installing the public package](#download-and-install), run these commands
+After [installing the public package](#download-and-install), inspect the contract
 from the extracted source folder:
 
 ```sh
 Rscript --vanilla exec/tidypanel.R describe
+```
+
+`describe` prints the `tidypanel.clean` contract. It does **not** create
+`request.json`. For a first run, pick one of the four fictional examples in
+`tool.examples`. Set its `request.output_dir` to a new directory outside the
+package. Write **only the `request` object** to `request.json` as UTF-8 JSON,
+then run:
+
+```sh
 Rscript --vanilla exec/tidypanel.R clean --request request.json
 ```
 
-`describe` returns the tool name `tidypanel.clean`, the request schema, exit codes
-and four fictional example request templates. Pick a template from `tool.examples`,
-choose a new output directory, then submit its `request` object.
 For caller data, declare missing markers from that source instead of guessing.
 
 - [AGENTS.md](AGENTS.md): compact setup, invocation and result-handling guide.
@@ -58,7 +64,7 @@ or automatic registration with every agent.
 
 ### Public Data From Around The World. Tested Beyond Toy Examples.
 
-| **630** | **5** | **0** |
+| **730** | **5** | **0** |
 | :---: | :---: | :---: |
 | Public-data source groups, deduplicated | Distinct subject areas | AI inference tokens for local cleaning |
 
@@ -181,10 +187,10 @@ Install the matching **v0.2.144 public source package** first. The launcher
 checks the installed edition and version before loading it. This is a local
 process interface, not an MCP server or automatic global tool registration.
 
-From the extracted source folder, an agent can inspect the interface and run a job:
+From the extracted source folder, [prepare the request](#for-ai-agents) or
+use the JSON below as `request.json` with a fresh output directory. Then run:
 
 ```sh
-Rscript --vanilla exec/tidypanel.R describe
 Rscript --vanilla exec/tidypanel.R clean --request request.json
 ```
 
