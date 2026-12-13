@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/R-4.1%2B-276DC3?style=flat-square" alt="R 4.1 or later">
   <a href="LICENSE.md"><img src="https://img.shields.io/badge/license-MIT-555555?style=flat-square" alt="MIT license"></a>
 </p>
-<p><a href="#validation-coverage"><strong>930 verified public-data source groups</strong></a> across 5 subject areas.</p>
+<p><a href="#validation-coverage"><strong>1030 verified public-data source groups</strong></a> across 5 subject areas.</p>
 <p><a href="#download-and-install"><img src="https://img.shields.io/badge/Download_%26_Install-R_source-0969DA?style=for-the-badge" alt="Download and install the R source package"></a></p>
 <p><a href="#for-ai-agents">For AI Agents</a> | <a href="#quick-start">Quick Start</a> | <a href="#four-small-examples">Four Examples</a> | <a href="AGENTS.md">Agent Guide</a> | <a href="#contact">Research &amp; Contact</a></p>
 </div>
@@ -65,7 +65,7 @@ or automatic registration with every agent.
 
 ### Public Data From Around The World. Tested Beyond Toy Examples.
 
-| **930** | **5** | **0** |
+| **1030** | **5** | **0** |
 | :---: | :---: | :---: |
 | Public-data source groups, deduplicated | Distinct subject areas | AI inference tokens for local cleaning |
 
@@ -240,11 +240,20 @@ counts and artifact paths; read only the data needed for the question.
 A preview, path, warning or audit can contain sensitive caller information.
 Redact it or keep it local unless sharing with the selected model is authorized.
 
+After a zero exit code, use the JSON text from stdout alone as `response_text`.
+In R, get the artifact paths from that response:
+
+```r
+reply <- jsonlite::fromJSON(response_text, simplifyVector = FALSE)
+stopifnot(identical(reply$status, "ok"))
+artifacts <- reply$artifacts
+```
+
 For type-preserving use in trusted R workflows, read `readRDS(artifacts$rds)$data`.
 When importing `artifacts$csv`, use the column metadata to load identifier
 columns as text. If blank fields should be read as missing, set
 `na.strings = ""` explicitly so R does not treat the literal text `NA` as
-missing. For example, to retain a code such as `001`:
+missing. For the **Numbers** demo, keep `001` as text rather than reading it as `1`:
 
 ```r
 read.csv(artifacts$csv, colClasses = c(record_code = "character"), na.strings = "")
