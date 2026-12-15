@@ -36,6 +36,7 @@
 #' @importFrom stringr str_remove_all str_trim str_to_lower
 clean_variable_names <- function(data) {
   clean_names <- stringr::str_trim(colnames(data))
+  clean_names <- chartr("\uff05", "%", clean_names)
   percentage_units <- grepl("%", clean_names, fixed = TRUE)
   fiscal_year_matches <- regmatches(
     clean_names,
