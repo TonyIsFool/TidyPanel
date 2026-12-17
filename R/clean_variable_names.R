@@ -37,7 +37,8 @@
 clean_variable_names <- function(data) {
   clean_names <- stringr::str_trim(colnames(data))
   clean_names <- chartr("\uff05", "%", clean_names)
-  percentage_units <- grepl("%", clean_names, fixed = TRUE)
+  percentage_units <- grepl("%", clean_names, fixed = TRUE) |
+    grepl("\\([[:blank:]]*(pct|percent|percentage)[[:blank:]]*\\)$", clean_names, ignore.case = TRUE)
   fiscal_year_matches <- regmatches(
     clean_names,
     regexec(

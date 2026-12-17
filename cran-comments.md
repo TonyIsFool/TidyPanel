@@ -1,4 +1,11 @@
-# Release (v0.2.147)
+# Release (v0.2.148)
+
+Column names now retain a trailing (pct), (percent) or (percentage)
+label just like (%), regardless of capitalization or horizontal padding.
+The label alone does not rescale values. Percentage points are not
+treated as percentages. The Agent request schema and demos are unchanged.
+
+## Previous Time Unit Heading Maintenance (v0.2.147)
 
 Time units in column headings now tolerate spaces and tabs inside the
 parentheses. For example, Delay ( days ) and Delay (days) both retain
