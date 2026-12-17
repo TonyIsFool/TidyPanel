@@ -64,12 +64,12 @@ clean_variable_names <- function(data) {
     paste0("fy", start_year, "_", sprintf("%02d", end_year %% 100L))
   }, character(1))
   has_parenthetical_time_unit <- grepl(
-    "\\((days?|weeks?|months?|years?|hours?|minutes?|seconds?)\\)\\s*$",
+    "\\([[:blank:]]*(days?|weeks?|months?|years?|hours?|minutes?|seconds?)[[:blank:]]*\\)\\s*$",
     clean_names,
     ignore.case = TRUE
   )
   parenthetical_time_units <- stringr::str_to_lower(sub(
-    ".*\\((days?|weeks?|months?|years?|hours?|minutes?|seconds?)\\)\\s*$",
+    ".*\\([[:blank:]]*(days?|weeks?|months?|years?|hours?|minutes?|seconds?)[[:blank:]]*\\)\\s*$",
     "\\1",
     clean_names,
     ignore.case = TRUE

@@ -1,4 +1,11 @@
-# Release (v0.2.146)
+# Release (v0.2.147)
+
+Time units in column headings now tolerate spaces and tabs inside the
+parentheses. For example, Delay ( days ) and Delay (days) both retain
+the days suffix. Values are not rescaled. The Agent request schema and
+four fictional examples are unchanged.
+
+## Previous Fiscal Year Heading Maintenance (v0.2.146)
 
 Explicit FY headings with an en dash now follow the same consecutive-year
 rule as headings with a hyphen. This keeps valid fiscal periods consistent
