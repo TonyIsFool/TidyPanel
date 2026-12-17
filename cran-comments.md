@@ -1,4 +1,11 @@
-# Release (v0.2.145)
+# Release (v0.2.146)
+
+Explicit FY headings with an en dash now follow the same consecutive-year
+rule as headings with a hyphen. This keeps valid fiscal periods consistent
+when reshaping wide tables. The Agent request schema and four fictional
+examples are unchanged.
+
+## Previous Percent Heading Maintenance (v0.2.145)
 
 Column name cleaning now treats the fullwidth percent sign like the ASCII
 percent sign. Percentage headings keep the same naming convention without
