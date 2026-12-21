@@ -1,4 +1,11 @@
-# Release (v0.2.148)
+# Release (v0.2.149)
+
+Column headings ending in a slash now keep the final letter of the
+preceding word. For example, Height/ becomes height, not heigh.
+Separate footnote markers such as the a/ in Rate a/ are still removed.
+The Agent request schema and four fictional examples are unchanged.
+
+## Previous Percent Heading Maintenance (v0.2.148)
 
 Column names now retain a trailing (pct), (percent) or (percentage)
 label just like (%), regardless of capitalization or horizontal padding.

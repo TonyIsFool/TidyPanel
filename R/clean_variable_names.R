@@ -177,7 +177,7 @@ clean_variable_names <- function(data) {
     "reference" = "ref"
   )
   
-  clean_names <- stringr::str_remove_all(clean_names, "\\s*[a-z]/\\s*$")
+  clean_names <- stringr::str_remove(clean_names, "(?:\\s+[a-z])?/\\s*$")
   clean_names <- stringr::str_remove_all(clean_names, "\\s*\\([^)]*\\)\\s*$")
   clean_names <- stringr::str_trim(clean_names)
   
