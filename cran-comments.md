@@ -1,4 +1,11 @@
-# Release (v0.2.149)
+# Release (v0.2.150)
+
+Hyphenated categorical headings now follow the same rules as spaced
+headings. For example, Sales-Status stays sales_status instead of being
+mapped to revenue alongside Sales. The Agent interface and the four
+fictional examples are unchanged.
+
+## Previous Trailing Slash Maintenance (v0.2.149)
 
 Column headings ending in a slash now keep the final letter of the
 preceding word. For example, Height/ becomes height, not heigh.

@@ -222,7 +222,7 @@ clean_variable_names <- function(data) {
     # 2. Regex Fuzzy Match (skip generated measures and categorical dimensions)
     is_generated_suffix <- grepl("_(currency|value|units|remarks)$", clean_names[i])
     is_categorical_suffix <- grepl(
-      "(^|[[:space:]_])(type|category|class|classification|group|code|status|flag)$",
+      "(^|[[:space:]_-])(type|category|class|classification|group|code|status|flag)$",
       clean_names[i]
     )
     is_identifier_suffix <- grepl(
