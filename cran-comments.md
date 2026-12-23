@@ -1,4 +1,10 @@
-# Release (v0.2.150)
+# Release (v0.2.151)
+
+Terminal percent labels (pct, percent, percentage) in paired fullwidth
+parentheses now match their ASCII equivalents. Only column names change;
+measurement values are not rescaled.
+
+## Previous Category Maintenance (v0.2.150)
 
 Hyphenated categorical headings now follow the same rules as spaced
 headings. For example, Sales-Status stays sales_status instead of being

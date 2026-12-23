@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/R-4.1%2B-276DC3?style=flat-square" alt="R 4.1 or later">
   <a href="LICENSE.md"><img src="https://img.shields.io/badge/license-MIT-555555?style=flat-square" alt="MIT license"></a>
 </p>
-<p><a href="#validation-coverage"><strong>1630 verified public-data source groups</strong></a> across 5 subject areas.</p>
+<p><a href="#validation-coverage"><strong>1730 verified public-data source groups</strong></a> across 5 subject areas.</p>
 <p><a href="#download-and-install"><img src="https://img.shields.io/badge/Download_%26_Install-R_source-0969DA?style=for-the-badge" alt="Download and install the R source package"></a></p>
 <p><a href="#for-ai-agents">For AI Agents</a> | <a href="#quick-start">Quick Start</a> | <a href="#four-small-examples">Four Examples</a> | <a href="AGENTS.md">Agent Guide</a> | <a href="#contact">Research &amp; Contact</a></p>
 </div>
@@ -65,7 +65,7 @@ or automatic registration with every agent.
 
 ### Public Data From Around The World. Tested Beyond Toy Examples.
 
-| **1630** | **5** | **0** |
+| **1730** | **5** | **0** |
 | :---: | :---: | :---: |
 | Public-data source groups, deduplicated | Distinct subject areas | AI inference tokens for local cleaning |
 
@@ -137,7 +137,7 @@ install.packages(dirname(file.choose()), repos = NULL, type = "source")
 <summary>Already have a built R source archive?</summary>
 
 ```r
-install.packages("TidyPanel_0.2.150.tar.gz", repos = NULL, type = "source")
+install.packages("TidyPanel_0.2.151.tar.gz", repos = NULL, type = "source")
 ```
 
 A built source archive also includes the example guide:
@@ -184,7 +184,7 @@ cleanup locally without invoking a model; your agent chooses the task and how
 much of the resulting data to read. The data preview is off by default;
 `preview_rows` does not suppress the separate audit preview.
 
-Install the matching **v0.2.150 public source package** first. The launcher
+Install the matching **v0.2.151 public source package** first. The launcher
 checks the installed edition and version before loading it. This is a local
 process interface, not an MCP server or automatic global tool registration.
 
@@ -288,7 +288,7 @@ same Rscript environment:
 Rscript --vanilla -e "p <- find.package('TidyPanel'); print(read.dcf(file.path(p, 'DESCRIPTION'), fields = c('Version', 'Config/TidyPanel/Edition')))"
 ```
 
-For this launcher, the version must be `0.2.150` and the edition `public`.
+For this launcher, the version must be `0.2.151` and the edition `public`.
 If no package is found or either value differs, install the matching public
 source package into the library used by that Rscript session.
 
