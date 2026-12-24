@@ -1,4 +1,10 @@
-# Release (v0.2.151)
+# Release (v0.2.152)
+
+Time units at the end of a heading now survive name normalization when
+enclosed in paired fullwidth parentheses. For example, Sales (days) and
+its fullwidth counterpart both become revenue_days. Values are unchanged.
+
+## Previous Percent Label Maintenance (v0.2.151)
 
 Terminal percent labels (pct, percent, percentage) in paired fullwidth
 parentheses now match their ASCII equivalents. Only column names change;
