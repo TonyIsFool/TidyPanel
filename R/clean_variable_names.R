@@ -45,7 +45,7 @@ clean_variable_names <- function(data) {
     clean_names,
     regexec(
       "^(?:fy\\s*)?((?:19|20)[0-9]{2})\\s*[-/]\\s*((?:19|20)?[0-9]{2})$",
-      sub("^(fy\\s*[0-9]{4}\\s*)\u2013", "\\1-", clean_names, ignore.case = TRUE),
+      sub("^(fy\\s*[0-9]{4}\\s*)[\u2013\uff0f]", "\\1-", clean_names, ignore.case = TRUE),
       ignore.case = TRUE
     )
   )

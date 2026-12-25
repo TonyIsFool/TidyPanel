@@ -1,4 +1,10 @@
-# Release (v0.2.152)
+# Release (v0.2.153)
+
+An explicit FY heading with a fullwidth slash now follows the same
+rules as its ASCII equivalent. Consecutive fiscal years keep their
+labels during reshaping. Measurement values are unchanged.
+
+## Previous Time Label Maintenance (v0.2.152)
 
 Time units at the end of a heading now survive name normalization when
 enclosed in paired fullwidth parentheses. For example, Sales (days) and
