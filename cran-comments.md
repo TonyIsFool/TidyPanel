@@ -1,4 +1,10 @@
-# Release (v0.2.153)
+# Release (v0.2.154)
+
+Explicit FY intervals with a typographic hyphen or nonbreaking hyphen
+now reshape like FY intervals with a standard hyphen. Year validation
+and the values under the headings are unchanged.
+
+## Previous Fiscal Slash Maintenance (v0.2.153)
 
 An explicit FY heading with a fullwidth slash now follows the same
 rules as its ASCII equivalent. Consecutive fiscal years keep their
