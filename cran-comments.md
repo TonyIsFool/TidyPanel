@@ -1,4 +1,10 @@
-# Release (v0.2.154)
+# Release (v0.2.155)
+
+Explicit FY ranges now accept fullwidth and small hyphens. Tables
+using these characters reshape like tables with ASCII hyphens, without
+changing data values or relaxing the consecutive-year check.
+
+## Previous Fiscal Hyphen Maintenance (v0.2.154)
 
 Explicit FY intervals with a typographic hyphen or nonbreaking hyphen
 now reshape like FY intervals with a standard hyphen. Year validation
