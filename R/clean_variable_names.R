@@ -87,7 +87,7 @@ clean_variable_names <- function(data) {
       clean_names[is_excel_date] <- as.character(as.Date(as.numeric(clean_names[is_excel_date]), origin = "1899-12-30"))
   }
   
-  slash_columns <- which(grepl("^[0-9]{1,2}/[0-9]{1,2}/[0-9]{2,4}$", clean_names))
+  slash_columns <- which(grepl("^[0-9]{1,2}/[0-9]{1,2}/([0-9]{2}|[0-9]{4})$", clean_names))
   if (length(slash_columns)) {
       slash_labels <- clean_names[slash_columns]
       two_digit_year <- grepl("/[0-9]{2}$", slash_labels)

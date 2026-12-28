@@ -1,4 +1,10 @@
-# Release (v0.2.155)
+# Release (v0.2.156)
+
+Slash-separated column labels with three-digit years now retain their
+component order and leading zeros as text. Dates with two- and four-digit
+years follow the existing rules.
+
+## Previous Fiscal Width Maintenance (v0.2.155)
 
 Explicit FY ranges now accept fullwidth and small hyphens. Tables
 using these characters reshape like tables with ASCII hyphens, without
