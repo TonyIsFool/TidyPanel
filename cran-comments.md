@@ -1,4 +1,9 @@
-# Release (v0.2.156)
+# Release (v0.2.157)
+
+Column headings with the small percent sign (U+FE6A) now follow the same
+naming rules as headings with ASCII %. Values are not rescaled.
+
+## Previous Slash Label Maintenance (v0.2.156)
 
 Slash-separated column labels with three-digit years now retain their
 component order and leading zeros as text. Dates with two- and four-digit

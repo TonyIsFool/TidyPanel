@@ -36,7 +36,7 @@
 #' @importFrom stringr str_remove_all str_trim str_to_lower
 clean_variable_names <- function(data) {
   clean_names <- stringr::str_trim(colnames(data))
-  clean_names <- chartr("\uff05", "%", clean_names)
+  clean_names <- chartr("\uff05\ufe6a", "%%", clean_names)
   clean_names <- sub("\uff08([[:blank:]]*(pct|percent|percentage|days?|weeks?|months?|years?|hours?|minutes?|seconds?)[[:blank:]]*)\uff09$",
                      "(\\1)", clean_names, ignore.case = TRUE)
   percentage_units <- grepl("%", clean_names, fixed = TRUE) |
