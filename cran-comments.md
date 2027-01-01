@@ -1,4 +1,10 @@
-# Release (v0.2.158)
+# Release (v0.2.159)
+
+Explicit FY headings with a figure dash (U+2012) or em dash (U+2014)
+now follow the existing consecutive-year rule. The change does not
+convert values or interpret bare ranges as fiscal years.
+
+## Previous Arabic Percent Maintenance (v0.2.158)
 
 The Arabic percent sign (U+066A) in column headings now follows the same
 naming rules as ASCII %. This changes names only, not measurement values.
