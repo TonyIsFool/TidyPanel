@@ -1,4 +1,9 @@
-# Release (v0.2.157)
+# Release (v0.2.158)
+
+The Arabic percent sign (U+066A) in column headings now follows the same
+naming rules as ASCII %. This changes names only, not measurement values.
+
+## Previous Small Percent Maintenance (v0.2.157)
 
 Column headings with the small percent sign (U+FE6A) now follow the same
 naming rules as headings with ASCII %. Values are not rescaled.
